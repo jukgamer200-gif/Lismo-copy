@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RexaCloud: Game, VPS and Dedicated Hosting</title>
+<meta name="description" content="Minecraft, game, VPS, VDS, dedicated and bare metal hosting from RexaCloud.">
+<meta name="theme-color" content="#07090a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- EDIT: brand "RexaCloud", the C object at the top of the script (promo code, Discord, email), and every PLACEHOLDER number.
+ IMAGE SLOTS (optional, each falls back to a built-in placeholder if the file is missing). Only use images you have the rights to:
+   img/services/{minecraft,vps,vds,dedicated,bare-metal,game,web}.png   img/games/<game-name-slug>.jpg (minecraft, hytale, fivem, ark-survival, rust, enshrouded...)
+   img/hw/hw-1.png hw-2.png hw-3.png   img/support.png -->
+<style>
+:root{--bg:#07090a;--ln:#1d2926;--tx:#f5f7f6;--mu:#6f7f95;--ac:#9be800;--cy:#4ff2ff}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 520px at 50% -120px,#13221b,transparent),var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}svg{width:1em;height:1em;flex:none}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+.bar{position:sticky;top:12px;z-index:20;width:calc(100% - 24px);max-width:1096px;margin:12px auto 0}
+.bi{display:flex;align-items:center;gap:16px;padding:8px 16px;border:1px solid var(--ln);border-radius:999px;background:#0a0f0dbb;backdrop-filter:blur(14px)}
+.br{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}.br b{color:var(--ac)}.sp{flex:1}
+.bi a,.bi button{display:flex;align-items:center;gap:8px;background:none;border:0;font-size:18px}.bi svg{font-size:26px}
+#menu{position:absolute;top:calc(100% + 10px);left:0;right:0;padding:14px 20px 20px;border:1px solid var(--ln);border-radius:28px;background:#0a110e;box-shadow:0 30px 80px #000}
+#menu[hidden]{display:none}summary{display:flex;justify-content:space-between;padding:18px 6px;font-size:20px;list-style:none;cursor:pointer}summary::after{content:"▾";color:var(--mu)}
+details[open] summary::after{transform:rotate(180deg)}details a{display:block;padding:8px 18px;color:var(--mu)}
+.mb{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;padding-top:20px;border-top:1px solid var(--ln)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 34px;border:1px solid var(--ln);border-radius:16px;background:#111815;font-weight:600;font-size:19px}
+.bt.p{background:linear-gradient(90deg,var(--ac),#6c9c00);color:#0a1200;border:0;box-shadow:0 0 44px #9be8002e}
+.gift{display:flex;align-items:center;gap:12px;max-width:640px;margin:34px auto 0;padding:10px;border:1px solid var(--ln);border-radius:999px;background:#0c1310;color:#cfd8e3;line-height:1.3}
+.gift>span{flex:1;text-align:center}.gift i,.gift button{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#141d19;border:0;color:var(--ac);font-size:22px}
+.gift button{border:1px solid var(--ln);color:var(--mu)}.gift b{padding:5px 12px;border-radius:999px;background:#1d2623;font-size:14px;letter-spacing:.06em}
+.hero{text-align:center;padding:48px 0 30px}
+h1{font-size:clamp(46px,9vw,92px);line-height:1.04;font-weight:700;letter-spacing:-.05em}
+em{font-style:normal;color:var(--ac)}h1 em{display:block}
+.hero p{max-width:620px;margin:22px auto 34px;color:#aab6c6;font-size:20px;line-height:1.65}
+.hero .bt{margin:6px}
+.ck{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;padding:26px 0;color:#cfd8e3}.ck span::before{content:"✓ ";color:var(--ac)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 18px;scrollbar-width:none;mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rail::-webkit-scrollbar{display:none}
+.sv{flex:0 0 160px;scroll-snap-align:center;padding:14px;border:1px solid var(--ln);border-radius:24px;background:#ffffff05;text-align:center;font-weight:600;transition:.2s}.sv:hover{border-color:var(--ac);transform:translateY(-3px)}
+.ic{display:grid;place-items:center;height:110px;margin-bottom:12px;font-size:56px;color:hsl(var(--h) 80% 70%);background:radial-gradient(circle at 50% 40%,hsl(var(--h) 70% 40% / .45),transparent 70%)}
+section{padding:78px 0;border-top:1px solid var(--ln)}
+.eb{color:var(--ac);font-size:14px;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
+h2{margin:14px 0;font-size:clamp(34px,6vw,56px);line-height:1.1;font-weight:700;letter-spacing:-.035em}h2 em{display:block}
+.lead{max-width:620px;color:var(--mu);font-size:19px;line-height:1.7}
+.fts{display:grid;gap:44px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.fh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:26px}.fh i{display:grid;place-items:center;width:58px;height:58px;border:1px solid var(--ln);border-radius:16px;background:#0e1411;color:var(--ac);font-size:28px}
+.fh small{color:#2a3733;letter-spacing:.2em}h3{font-size:24px;font-weight:600;margin-bottom:8px}.fts p{color:var(--mu);font-size:18px}
+.gm{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.g{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:3/4;padding:26px 24px;border:1px solid var(--ln);border-radius:24px;overflow:hidden;background:linear-gradient(160deg,hsl(var(--h) 55% 30%),hsl(var(--h) 60% 7%));transition:.25s}
+.g:hover{transform:translateY(-4px);border-color:var(--ac)}.g b{font-size:22px;line-height:1.2}.g small{color:#ffffff99}.x{display:none}.all .x{display:flex}
+.more{display:block;margin:36px auto 0}
+.sts{display:flex;flex-wrap:wrap;gap:20px 44px;margin:50px 0}.sts b{display:block;font-size:50px;font-weight:600;letter-spacing:-.03em;line-height:1.1}.sts b u{text-decoration:none;color:var(--ac);font-size:.7em}
+.sts small{color:var(--mu);font-size:14px;letter-spacing:.22em;text-transform:uppercase}
+.ch{margin-top:30px;padding-top:40px;border-top:1px solid var(--ln)}.ch svg{width:100%;height:auto;font-size:inherit;margin-top:24px}
+.lg2{display:flex;gap:30px;margin-top:20px;color:var(--mu);font-size:15px}.lg2 span::before{content:"";display:inline-block;width:38px;border-top:3px solid var(--ac);margin-right:14px;vertical-align:middle}.lg2 span+span::before{border-top:2px dashed #55637a}
+.ax{display:flex;justify-content:space-between;color:var(--mu);font-size:14px;letter-spacing:.2em;margin-top:16px}.ax em{color:#6c9c00}
+.hw{display:flex;gap:20px;align-items:center;padding:30px 0;border-bottom:1px solid var(--ln)}.hw i{display:grid;place-items:center;flex:none;width:120px;height:108px;border:2px solid #3b2a1c;background:#101614;color:var(--ac);font:700 22px/1 Inter;font-style:normal;letter-spacing:.04em}
+.hw h3{font-size:28px;margin:0}.hw small{color:var(--ac);letter-spacing:.2em;font-size:14px;font-weight:500}.hw p{color:var(--mu);font-size:18px;margin-top:8px}
+.stp{position:relative;margin-top:50px}.s3{display:flex;gap:26px;padding-bottom:50px;opacity:.5;transition:.4s}.s3.on{opacity:1}
+.s3 i{display:grid;place-items:center;flex:none;width:100px;height:100px;border:2px solid var(--ln);border-radius:50%;font-style:normal;color:var(--mu);letter-spacing:.1em;transition:.4s}
+.s3.on i{border-color:var(--cy);color:var(--ac);box-shadow:0 0 0 14px #9be8000f,0 0 40px #4ff2ff44}
+.s3 p{color:var(--mu);font-size:18px}.s3 small{display:block;margin-top:14px;color:#566378;letter-spacing:.18em;font-size:13px;text-transform:uppercase}
+.cp{display:flex;flex-wrap:wrap;gap:14px 40px;padding:30px 0 20px;border-top:1px solid var(--ln);color:#8a99ad;letter-spacing:.16em;font-size:15px;text-transform:uppercase}.cp span::before{content:"● ";color:#5c9a00}
+.lk{color:var(--mu);display:flex;gap:12px;align-items:center}.lk svg{color:var(--ac);font-size:22px}
+.gl{position:relative;width:min(100%,520px);aspect-ratio:1;margin:30px auto 0;border-radius:50%;cursor:grab;touch-action:pan-y;box-shadow:0 0 0 2px #1c7a4466,inset 0 0 70px #1c7a4430,0 0 90px #1c7a4426}.gl:active{cursor:grabbing}
+.gl canvas{display:block;width:100%;height:100%;border-radius:50%}.hint{margin-top:16px;text-align:center;color:var(--mu);font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+.card{display:grid;gap:30px;padding:36px 30px;border:1px solid var(--ln);border-radius:30px;background:linear-gradient(180deg,#0c1512,#070a09);margin-top:40px}
+.card h3{font-size:38px;letter-spacing:-.03em;margin:12px 0}.card .eb::before{content:"";display:inline-block;width:10px;height:10px;margin-right:14px;border-radius:50%;background:var(--ac)}
+.av{display:grid;place-items:center;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#1b3a2a,transparent 70%);color:var(--ac);font-size:70px}
+.rows{border:1px solid var(--ln);border-radius:24px;overflow:hidden}.rows a{display:flex;gap:18px;align-items:center;padding:18px;border-top:1px solid var(--ln)}.rows a:first-child{border:0}.rows a:hover{background:#ffffff08}
+.rows i{display:grid;place-items:center;width:58px;height:58px;border:1px solid var(--ln);border-radius:16px;background:#0e1411;color:var(--mu);font-size:26px}.rows b{display:block;font-size:20px;font-weight:500}.rows small{color:var(--mu);font-size:16px}.rows span{flex:1}
+.cta{text-align:center}.cta .lead{margin:0 auto 34px}.cta .bt{display:flex;max-width:600px;margin:12px auto;letter-spacing:.14em;text-transform:uppercase;font-size:18px}
+.cm{max-width:690px;margin:60px auto 0;padding:34px 30px;border:1px solid #0f4d3a;border-radius:26px;background:#08150f;text-align:left}.cm h3{display:flex;gap:14px;align-items:center;font-size:30px}.cm h3 svg{color:#00b67a}.cm p{color:var(--mu);font-size:19px;margin:8px 0 22px}
+.cm .bt{display:flex;max-width:none;margin:0;background:linear-gradient(90deg,#00b67a,#00814f);border:0;text-transform:none;letter-spacing:0;font-size:20px}
+footer{padding:70px 0 40px;border-top:1px solid var(--ln)}.fb{display:flex;align-items:center;gap:18px;font-size:28px;font-weight:700;letter-spacing:.3em}.fb b{color:var(--ac)}
+footer .lead{margin:26px 0}.so{display:flex;gap:14px}.so a{display:grid;place-items:center;width:78px;height:78px;border:1px solid var(--ln);border-radius:50%;background:#0e1411;color:var(--mu);font-size:30px}.so a:hover{color:var(--ac)}
+.fi{display:flex;gap:12px;align-items:center;margin-top:22px;color:var(--mu)}
+.fc{display:grid;grid-template-columns:repeat(2,1fr);gap:50px 20px;margin:50px 0;padding-top:40px}.fc h4{margin-bottom:26px;color:#5f6e83;font-size:15px;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+.fc a{display:block;padding:9px 0;color:#8a99ad;font-size:19px}.fc a:hover{color:var(--ac)}
+.bm{padding-top:30px;border-top:1px solid var(--ln);color:var(--mu)}.bm div{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:20px;font-size:15px}.bm i{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:var(--ac)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+@media(min-width:900px){.gm{grid-template-columns:repeat(4,1fr)}.card{grid-template-columns:1fr 1fr;align-items:start}.fc{grid-template-columns:repeat(5,1fr)}.rail{justify-content:center}.hero{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+h1,h2{background:linear-gradient(135deg,#fff 42%,#6a7a9c 118%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 em,h2 em{background:linear-gradient(90deg,#a9f500,#6fa800 115%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.24s}.hero>:nth-child(4){animation-delay:.32s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.bar.s .bi{background:#0a0f0ded;box-shadow:0 14px 50px #000c}
+.ck{border-top:1px solid var(--ln);margin-top:14px}
+.sv{margin-top:48px;padding:0 14px 16px}.ic{position:relative;height:104px;margin:0 -2px 10px}
+.ic img{position:absolute;left:50%;bottom:-6px;width:118%;max-width:none;height:150px;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 14px 22px #000a);transition:transform .4s}
+.sv:hover .ic img{transform:translateX(-50%) translateY(-6px)}.ic.ok svg{display:none}.ic.ok{background:none}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}.g:hover img{transform:scale(1.06)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#000c)}.g b,.g small{position:relative;z-index:1}
+.chv{display:inline-flex;transition:.3s}.all .chv{transform:rotate(180deg)}
+.ch svg .a1,.ch svg .l2,.ch svg circle{opacity:0;transition:opacity 1s 1s}.ch.in svg .a1,.ch.in svg .l2,.ch.in svg circle{opacity:1}
+.ch svg .l1{stroke-dasharray:360;stroke-dashoffset:360;transition:stroke-dashoffset 1.8s ease}.ch.in svg .l1{stroke-dashoffset:0}
+.hr{padding:30px 0;border-bottom:1px solid var(--ln)}.hr .hw{padding:0;border:0}.hr>p{margin-top:22px;color:var(--mu);font-size:18px}
+.tl{flex:none;width:120px;height:108px}.tl img{display:block;width:100%;height:100%;object-fit:cover}
+.s3{opacity:1}.s3 h3{color:#7c8aa6;transition:color .4s}.s3.on h3,.s3.done h3{color:#fff}.s3.done i{border-color:#3fdc8a;color:var(--ac)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.av{flex:none;width:130px;height:130px}.av img{width:100%;height:100%;object-fit:contain}
+.card{box-shadow:inset 0 1px 0 #9be80066}
+@media(min-width:900px){.rail{justify-content:flex-start}.rail>:first-child{margin-left:auto}.rail>:last-child{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+
+.fh2{display:flex;justify-content:space-between;align-items:center;margin-top:70px;padding-bottom:18px}.fh2 span:last-child{color:#3d4b60;font-size:14px;letter-spacing:.2em;text-transform:uppercase}
+.faq{border-top:1px solid var(--ln)}.q{border-bottom:1px solid var(--ln);transition:background .3s}.q.o{background:#ffffff08}
+.q button{display:flex;gap:18px;align-items:center;width:100%;padding:26px 18px;background:none;border:0;text-align:left;font-size:22px;line-height:1.5;color:#fff}
+.q .n{flex:none;display:grid;place-items:center;width:52px;height:36px;border:1px solid var(--ln);border-radius:10px;color:var(--mu);font-size:15px;letter-spacing:.1em;transition:.3s}
+.q .t{flex:1}.q .pm{flex:none;display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--ln);border-radius:50%;color:var(--mu);font-size:22px;transition:.3s}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}.q.o .a{grid-template-rows:1fr}.q .a>div{overflow:hidden}
+.q .a p{margin:0 18px 26px 70px;padding:4px 0 4px 34px;border-left:2px solid #5c7a18;color:var(--mu);font-size:19px;line-height:1.7}
+.q.o .n,.q.o .pm{border-color:#3a5a12;color:var(--ac);background:#10200a}.q.o .pm{transform:rotate(45deg)}
+.more2{margin-top:34px;color:var(--mu);font-size:17px}.more2 a{margin-left:10px;color:#b7f23a}
+</style></head><body>
+
+<header class="bar"><div class="bi">
+  <a class="br" href="#"><i class="lg"></i><span>Rexa<b>Cloud</b></span></a><span class="sp"></span>
+  <a href="#cart" aria-label="Cart" id="cart"></a><a href="#login"><i class="ui" data-i="user"></i>Login</a>
+  <button id="mt" aria-label="Menu" aria-expanded="false"></button></div>
+  <nav id="menu" hidden>
+    <details><summary>Hosting</summary><div id="m1"></div></details>
+    <details><summary>Resources</summary><a href="#faq">FAQ</a><a href="#status">Status</a><a href="#infra">Infrastructure</a><a href="#news">News</a></details>
+    <details><summary>Contact</summary><a href="#ticket">Open a ticket</a><a id="m2" href="#">Discord</a><a id="m3" href="#">Email</a></details>
+    <div class="mb"><a class="bt" href="#login">Sign in</a><a class="bt p" href="#register">Create account</a></div>
+  </nav></header>
+
+<main>
+<div class="w"><div class="gift"><i class="ui" data-i="mail"></i><span>A welcome gift for your next chapter</span><b>5% OFF</b><button id="cp" aria-label="Copy discount code"></button></div>
+<div class="hero"><h1>Hosting that keeps up <em>with your ambition.</em></h1>
+<p>Bring your servers, communities and projects online on fast, reliable infrastructure built to grow with you.</p>
+<a class="bt p" href="#register">Start for free</a> <a class="bt" href="#services">Explore services</a></div>
+<div class="ck"><span>Made for builders</span><span>Flexible plans</span><span>One simple panel</span></div></div>
+
+<div class="rail" id="rail"></div>
+
+<section id="why"><div class="w"><div class="fts" id="fts"></div></div></section>
+
+<section id="games"><div class="w"><p class="eb">Game hosting</p><h2>Pick a game. <em>Own the server.</em></h2>
+<p class="lead">Deploy your favorite world in minutes. Managed, DDoS protected and tuned for low latency from day one.</p>
+<div class="gm" id="gm"></div><button class="bt more" id="more"></button></div></section>
+
+<section id="perf"><div class="w"><p class="eb">High performance</p><h2>Built fast. <em>Kept steady.</em></h2>
+<p class="lead">Quick CPUs, NVMe storage and redundant networking chosen for real workloads. Performance that holds its shape when traffic climbs.</p>
+<div class="sts"><div><b>99.99<u>%</u></b><small>Network uptime</small></div><div><b>&lt;20<u>ms</u></b><small>Avg. latency</small></div><div><b>10</b><small>Global regions</small></div></div>
+<div class="ch"><p class="eb" style="color:var(--mu)">Performance under load</p><p style="font-size:22px;margin-top:8px">The gap widens when traffic spikes.</p>
+<div class="lg2"><span>RexaCloud</span><span>Typical providers</span></div>
+<svg viewBox="0 0 330 140" role="img" aria-label="Chart: RexaCloud stays flat as load rises while typical providers decline"><defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9be800" stop-opacity=".22"/><stop offset="1" stop-color="#9be800" stop-opacity="0"/></linearGradient><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#3fbf6b"/><stop offset=".5" stop-color="#4ff2ff"/><stop offset="1" stop-color="#6fdc7a"/></linearGradient></defs>
+<g stroke="#1d2926"><path d="M0 22h330M0 52h330M0 82h330M0 112h330"/></g>
+<path class="a1" d="M0 48C90 40 200 26 330 22V112H0z" fill="url(#fl)"/><path class="l1" d="M0 48C90 40 200 26 330 22" fill="none" stroke="url(#ln)" stroke-width="3"/>
+<path class="l2" d="M0 52C60 58 90 78 150 94S260 108 330 108" fill="none" stroke="#55637a" stroke-width="2" stroke-dasharray="6 6"/><circle cx="328" cy="22" r="6" fill="#9be800"/><circle cx="328" cy="108" r="5" fill="#3a475b"/></svg>
+<div class="ax"><span>IDLE</span><span>25%</span><span>50%</span><span>75%</span><em>PEAK</em></div><p style="color:var(--mu);font-size:15px;margin-top:20px">Illustrative comparison across increasing traffic, not a benchmark.</p></div></div></section>
+
+<section id="hw"><div class="w"><p class="eb">Built on</p><h2>Real hardware for <em>real workloads.</em></h2>
+<p class="lead">No noisy neighbours and no bargain-bin parts. Every node is built around fast cores, quick storage and a network that stays responsive.</p>
+<div id="hwl" style="margin-top:30px"></div><div class="cp" style="margin-top:20px"><span>NVMe storage</span><span>Fast memory</span><span>DDoS protection</span><span>24/7 monitoring</span></div></div></section>
+
+<section id="setup"><div class="w"><h2>Everything you need for setup. <em>Handled for you.</em></h2>
+<p class="lead">Choose what you need. We provision it, install the stack and keep it running, with no config files to write.</p>
+<div class="sts"><div><b>&lt;60<u>s</u></b><small>Deploy time</small></div><div><b>24/7</b><small>Monitoring</small></div><div><b>0</b><small>Manual setup</small></div></div></div></section>
+<section id="steps"><div class="w"><p class="eb">Setup, without the setup</p><h2>Pick a plan. <em>Get a running server.</em></h2>
+<p class="lead">We handle the repetitive work so you can get back to what you are building.</p>
+<div class="stp" id="stp"></div>
+<div class="cp"><span>Instant installs</span><span>Automated backups</span><span>DDoS protection</span><span>Crash recovery</span></div>
+<p class="lk"><i class="ui" data-i="lock"></i>Every action is logged and reversible.</p></div></section>
+
+<section id="net"><div class="w"><p class="eb">Global network</p><h2>Close to your players. <em>Wherever they are.</em></h2>
+<p class="lead">Edge regions connected by a private backbone and tuned for real-time play.</p>
+<div class="sts" style="display:grid;grid-template-columns:1fr 1fr"><div><b>10</b><small>Edge regions</small></div><div><b>3</b><small>Continents</small></div><div><b>99.99%</b><small>Uptime</small></div><div><b>&lt;20ms</b><small>Median routing</small></div></div>
+<div class="gl"><canvas id="g" aria-label="Interactive globe. Drag to rotate."></canvas></div><p class="hint">Drag to rotate</p></div></section>
+
+<section id="support"><div class="w"><p class="eb">Support</p><h2>Questions? <em>Real answers.</em></h2>
+<p class="lead">Everything you need to know before your first deploy. Still curious? A real person is one message away.</p>
+<div class="card"><div class="top"><div><p class="eb">Support online</p><h3>Talk to a human.</h3><p class="lead" style="font-size:18px">A real person, not a script. Tell us what you are building and we will help you get there.</p></div><div class="av"><i class="ui" data-i="user"></i><img src="img/support.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></div></div>
+<div class="rows"><a href="#chat"><i class="ui" data-i="chat"></i><span><b>Talk to support</b><small>Start a conversation with the team.</small></span>→</a><a href="#ticket"><i class="ui" data-i="ticket"></i><span><b>Open a ticket</b><small>Track issues from your client area.</small></span>→</a><a href="#client"><i class="ui" data-i="grid"></i><span><b>Client area</b><small>Servers, invoices and account.</small></span>→</a></div></div><div class="fh2"><span class="eb">Answers</span><span>06 topics</span></div><div class="faq" id="faq"></div><p class="more2">Still need a hand? <a href="#chat">Contact the team →</a></p></div></section>
+
+<section class="cta"><div class="w"><h2>Ready to host with <em>RexaCloud?</em></h2>
+<p class="lead">Launch a game server, VPS or database in minutes on fast NVMe hardware, with real support behind you.</p>
+<a class="bt p" id="dc" href="#">Get Discord hosting</a><a class="bt" href="#services">View all products</a>
+<div class="cm"><h3><i class="ui" data-i="star"></i>Join the community</h3><p>Talk to other customers, get news and ask the team anything.</p><a class="bt" id="dc2" href="#">Open Discord ↗</a></div></div></section>
+</main>
+
+<footer><div class="w"><div class="fb"><i class="lg"></i><span>REXA<b>CLOUD</b></span></div>
+<p class="lead">Game, VPS and dedicated hosting for people building what's next.</p>
+<div class="so"><a href="#" aria-label="Discord"><i class="ui" data-i="chat"></i></a><a href="#" aria-label="YouTube"><i class="ui" data-i="play"></i></a><a href="#" aria-label="Instagram"><i class="ui" data-i="cam"></i></a></div>
+<p class="fi"><i class="ui" data-i="clock"></i>24/7 monitoring &amp; support</p><p class="fi"><i class="ui" data-i="mail"></i><span id="em"></span></p>
+<div class="fc" id="fc"></div>
+<div class="bm">© 2026 Rexa<b style="color:var(--ac)">Cloud</b>. All rights reserved.<div><span><i></i>All systems operational</span><span>Built for the next world.</span></div></div></div></footer>
+
+<script>
+const C={code:"WELCOME5",discord:"#",email:"help@example.com"}; // PLACEHOLDERS: replace
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const P={user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',mail:'<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 8l9 6 9-6"/>',
+ lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',ticket:'<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M12 7v10"/>',
+ grid:'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',
+ star:'<path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z"/>',play:'<rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10 9.5v5l4-2.5z"/>',
+ cam:'<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',cart:'<path d="M3 4h3l2 11h10l2-8H7"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/>',
+ copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/>',ok:'<path d="M5 12l5 5 9-10"/>',menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',
+ up:'<path d="M7 17L17 7M8 7h9v9"/>',shield:'<path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',users:'<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 6a3 3 0 010 6M18 15c2 .6 3 2.200 3 5"/>',comp:'<circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4 1 2-5z"/>',srv:'<rect x="5" y="3" width="14" height="5" rx="1.5"/><rect x="5" y="10" width="14" height="5" rx="1.5"/><rect x="5" y="17" width="14" height="4" rx="1.5"/>'};
+const I=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
+Object.assign(P,{dn:'<path d="m6 9 6 6 6-6"/>',
+ rocket:'<path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>',
+ shield:'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+ users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+ comp:'<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/>'});
+$$(".ui").forEach(e=>e.innerHTML=I(e.dataset.i));$("#cart").innerHTML=I("cart");$("#cp").innerHTML=I("copy");$("#mt").innerHTML=I("menu");
+const LOGO='<svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M20 2l15 9v18l-15 9-15-9V11z" fill="#9be800"/><path d="M14 28V12h8a5 5 0 010 10h-8m7 0l6 6" stroke="#07090a" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+$$(".lg").forEach(e=>e.innerHTML=LOGO);
+const SV=[["Minecraft Hosting","minecraft"],["VPS Hosting","vps"],["VDS Hosting","vds"],["Dedicated Servers","dedicated"],["Bare Metal Servers","bare-metal"],["Game Hosting","game"],["Web Hosting","web"]];
+$("#rail").innerHTML=SV.map((s,i)=>`<a class="sv" href="#${s[1]}" style="--h:${95+i*30}"><div class="ic">${I("srv")}<img src="img/services/${s[1]}.png" alt="" loading="lazy" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></div>${s[0]}</a>`).join("");
+$("#m1").innerHTML=SV.map(s=>`<a href="#${s[1]}">${s[0]}</a>`).join("");
+$("#fts").innerHTML=[["rocket","Room for your ambition","Start with one server and grow into a global community without changing how you work."],["shield","Trust in the details","Quality hardware, redundant storage and a network built to stay up."],["users","Your people. Your space.","Private environments, granular access and a panel your whole team can use."],["comp","Always watching","Proactive monitoring that spots problems before they spread."]]
+ .map((f,i)=>`<div><div class="fh"><i>${I(f[0])}</i><small>0${i+1}</small></div><h3>${f[1]}</h3><p>${f[2]}</p></div>`).join("");
+const G="Minecraft|Sandbox survival,Hytale|Adventure sandbox,FiveM|Roleplay servers,ARK: Survival|Dinosaur survival,Rust|Hardcore survival,Enshrouded|Survival action RPG,Palworld|Creature survival,Valheim|Viking co-op,Terraria|2D sandbox,7 Days to Die|Zombie survival,Satisfactory|Factory building,Project Zomboid|Isometric survival,Counter-Strike 2|Competitive shooter".split(",");
+$("#gm").innerHTML=G.map((g,i)=>{g=g.split("|");return`<a class="g ${i>5?"x":""}" href="#game" style="--h:${(i*47+20)%360}"><img src="img/games/${g[0].toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}.jpg" alt="" loading="lazy" onerror="this.remove()"><b>${g[0]}</b><small>${g[1]}</small></a>`}).join("");
+const mb=$("#more"),mx=o=>mb.innerHTML=(o?"Show fewer games":`Show all ${G.length} games`)+`<span class="chv">${I("dn")}</span>`;mb.onclick=()=>mx($("#gm").parentNode.classList.toggle("all"));mx(0);
+$("#stp").innerHTML=[["Choose","Pick the game, plan and region.","Select your plan"],["Deploy","We install and tune the stack for you.","Compute · Stack · Network"],["Manage","Backups, updates and monitoring stay on.","Always-on operations"]]
+ .map((s,i)=>`<div class="s3"><i>0${i+1}</i><div><h3 style="font-size:34px">${s[0]}</h3><p>${s[1]}</p><small>${s[2]}</small></div></div>`).join("");
+const ss=[...$$(".s3")];function stp(){let a=-1;ss.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.55)a=i});ss.forEach((e,i)=>{e.classList.toggle("done",i<a);e.classList.toggle("on",i===a)})}
+addEventListener("scroll",stp,{passive:true});stp();
+$("#fc").innerHTML=[["Hosting",SV.map(s=>[s[0],s[1]])],["Company",[["Home","/"],["All hosting","#services"],["Infrastructure","#infra"],["News","#news"],["Create account","#register"]]],["Support",[["FAQ","#faq"],["Submit a ticket","#ticket"],["Client area","#client"],["Status","#status"],["Cart","#cart"]]],
+ ["Legal",["Terms of service","Privacy policy","Security & data protection","Billing & cancellation","Refund policy","Service level agreement","Acceptable use policy","Abuse & copyright reports","Domain registration policy","Cookie policy"].map(l=>[l,"#legal"])]]
+ .map(c=>`<div><h4>${c[0]}</h4>${c[1].map(l=>`<a href="${l[1]}">${l[0]}</a>`).join("")}</div>`).join("");
+["#dc","#dc2","#m2"].forEach(s=>$(s).href=C.discord);$("#m3").href="mailto:"+C.email;$("#em").textContent=C.email;
+const mn=$("#menu"),mt=$("#mt");mt.onclick=()=>{const o=mn.hidden;mn.hidden=!o;mt.setAttribute("aria-expanded",o);mt.innerHTML=I(o?"x":"menu")};
+$("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(C.code)}catch(e){}$("#cp").innerHTML=I("ok");setTimeout(()=>$("#cp").innerHTML=I("copy"),1600)};
+
+P.plus='<path d="M12 5v14M5 12h14"/>';
+const FQ=[["How fast can I get my server online?","Most game servers are set up automatically as soon as your order is confirmed, usually within minutes. VPS and dedicated servers can take a little longer."],
+["What happens if my server crashes?","Servers are monitored around the clock and restarted automatically after a crash. Backups let you roll back if something goes wrong."],
+["Do you support mods and plugins?","Yes. Install mods, plugins and modpacks for supported games from the control panel, or upload your own files."],
+["Is DDoS protection included?","Yes. Network-level DDoS protection is included on every plan at no extra cost."],
+["What hardware do you use?","Fast CPUs, NVMe storage and redundant networking. See the hardware section above for the details."],
+["Can I upgrade or move regions later?","You can upgrade your plan at any time. Moving to another region is possible on request."]]; // PLACEHOLDER answers: make them match what you really offer
+$("#faq").innerHTML=FQ.map((f,i)=>`<div class="q${i?"":" o"}"><button aria-expanded="${i?0:1}"><span class="n">0${i+1}</span><span class="t">${f[0]}</span><span class="pm">${I("plus")}</span></button><div class="a"><div><p>${f[1]}</p></div></div></div>`).join("");
+$$("#faq .q button").forEach(b=>b.onclick=()=>{const q=b.parentNode,open=!q.classList.contains("o");$$("#faq .q").forEach(x=>{x.classList.remove("o");x.firstChild.setAttribute("aria-expanded",0)});if(open){q.classList.add("o");b.setAttribute("aria-expanded",1)}});
+const HW=[["High-clock CPUs","HIGH-CLOCK","Fast cores for game servers, real-time workloads and burst traffic.","GHz"],["High-core CPUs","HIGH-CORE","Dense compute for VPS, bots and multi-service deployments.","CORES"],["High-frequency CPUs","HIGH-FREQUENCY","Responsive single-thread performance for apps, panels and services.","CPU"]]; // PLACEHOLDER: name your real CPUs
+$("#hwl").innerHTML=HW.map((x,i)=>`<div class="hr"><div class="hw"><div class="tl"><i>${x[3]}</i><img src="img/hw/hw-${i+1}.png" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()"></div><div><h3>${x[0]}</h3><small>${x[1]}</small></div></div><p>${x[2]}</p></div>`).join("");
+const bar=$(".bar");addEventListener("scroll",()=>bar.classList.toggle("s",scrollY>20),{passive:true});
+/* scroll reveal: elements fade up once, then the helper classes are removed so hover effects stay fast */
+$$(".fts>div,.g,.sts>div,.hr,.card,.rows a,.lead,.eb,.lk,.cp,.gift").forEach((e,i)=>{e.classList.add("rv");e.style.transitionDelay=(i%4)*70+"ms"});
+const ro=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const e=x.target;ro.unobserve(e);e.classList.add("in");if(e.classList.contains("rv"))setTimeout(()=>{e.classList.remove("rv","in");e.style.transitionDelay=""},1100)}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+$$(".rv,.ch").forEach(e=>ro.observe(e));
+/* service carousel: advances one card every 2.8s, pauses while touched, hovered or focused */
+const rl=$("#rail");let rp=0;
+setInterval(()=>{if(rp||matchMedia("(prefers-reduced-motion:reduce)").matches)return;const c=rl.children[0].offsetWidth+16;rl.scrollLeft+c*1.5>=rl.scrollWidth-rl.clientWidth?rl.scrollTo({left:0,behavior:"smooth"}):rl.scrollBy({left:c,behavior:"smooth"})},2800);
+["pointerenter","pointerdown","focusin"].forEach(t=>rl.addEventListener(t,()=>rp=1));["pointerleave","pointerup","pointercancel","focusout"].forEach(t=>rl.addEventListener(t,()=>rp=0));
+
+/* Interactive globe: drag to rotate, coasts are coarse polygons turned into dots */
+const L=[[-165,65,-125,70,-95,72,-80,70,-60,58,-65,45,-80,25,-90,29,-97,26,-97,20,-88,21,-83,10,-78,8,-86,12,-105,20,-110,24,-117,32,-124,40,-125,49,-135,58,-150,60],
+[-78,8,-60,10,-50,0,-35,-6,-40,-22,-58,-38,-66,-55,-74,-50,-72,-30,-81,-5],[-10,36,-9,43,-2,48,5,52,10,57,20,60,30,70,40,68,40,55,30,45,28,41,20,40,15,38,8,44,0,38],
+[-17,21,-10,35,10,37,32,31,43,12,51,12,40,-15,35,-25,20,-35,12,-18,9,4,-8,5,-17,14],[40,68,60,75,100,78,140,72,180,68,165,60,140,52,130,40,122,30,110,20,105,10,100,5,95,15,80,8,72,20,58,24,45,13,35,32,28,41,40,55],
+[113,-22,130,-12,142,-11,153,-27,146,-39,115,-34],[-55,60,-20,70,-20,82,-60,82,-70,76],[130,32,142,36,142,44,138,38]];
+const inside=(p,lo,la)=>{let c=0;for(let i=0,j=p.length-2;i<p.length;j=i,i+=2){const a=p[i],b=p[i+1],x=p[j],y=p[j+1];if((b>la)!=(y>la)&&lo<(x-a)*(la-b)/(y-b)+a)c=!c}return c};
+const xyz=(la,lo,l)=>{const a=la*Math.PI/180,b=lo*Math.PI/180;return[Math.cos(a)*Math.sin(b),Math.sin(a),Math.cos(a)*Math.cos(b),l]};
+const pts=[];for(let la=-84;la<=84;la+=3){const st=3/Math.cos(la*Math.PI/180);for(let lo=-180;lo<180;lo+=st)pts.push(xyz(la,lo,L.some(p=>inside(p,lo,la))?1:0))}
+const RG=[[40,-74],[37,-122],[51,0],[50,8],[1,103],[35,139],[19,73],[-33,151],[-23,-46],[25,55]].map(r=>xyz(r[0],r[1],2));
+const cv=$("#g"),cx=cv.getContext("2d"),tilt=.4,RM=matchMedia("(prefers-reduced-motion:reduce)").matches;let rot=-.6,vel=0,drag=0,lx=0,vis=1;
+cv.addEventListener("pointerdown",e=>{drag=1;lx=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",e=>{if(drag){const d=e.clientX-lx;lx=e.clientX;rot+=d*.009;vel=d*.009}});
+["pointerup","pointercancel"].forEach(t=>cv.addEventListener(t,()=>drag=0));
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+function draw(){requestAnimationFrame(draw);if(!vis)return;
+ const d=devicePixelRatio||1,s=cv.clientWidth*d;if(cv.width!==Math.round(s))cv.width=cv.height=Math.round(s);
+ if(!drag){rot+=vel;vel*=.94;if(!RM)rot+=.0025}
+ const R=s*.47,c=s/2,cr=Math.cos(rot),sr=Math.sin(rot),ct=Math.cos(tilt),st=Math.sin(tilt);cx.clearRect(0,0,s,s);
+ const pr=p=>{const x=p[0]*cr+p[2]*sr,z1=-p[0]*sr+p[2]*cr;return[c+x*R,c-(p[1]*ct-z1*st)*R,p[1]*st+z1*ct]};
+ for(const land of[0,1]){cx.fillStyle=land?"#5fe08a":"#1f6b4a";for(const p of pts){if(p[3]!==land)continue;const q=pr(p);if(q[2]>0){cx.globalAlpha=(land?.9:.28)*(.2+.8*q[2]);cx.fillRect(q[0],q[1],1.7*d,1.7*d)}}}
+ cx.globalAlpha=1;cx.fillStyle="#4ff2ff";cx.shadowColor="#4ff2ff";cx.shadowBlur=10*d;
+ for(const p of RG){const q=pr(p);if(q[2]>.05){cx.beginPath();cx.arc(q[0],q[1],2.6*d,0,7);cx.fill()}}cx.shadowBlur=0}
+draw();
+</script></body></html>
